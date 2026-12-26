@@ -2,6 +2,54 @@
   "total": 2303,
   "listings": [
     {
+      "uniqueCode": "S2D02-01",
+      "type": "highlight",
+      "title": "Argentina",
+      "subtitle": "2022 FIFA World Cup Qatar™  \nARG 3 - 3 FRA, **SAVE: Emiliano Martinez 123'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//a3ace9fe-d578-4a79-9279-7562099f82b8.jpeg",
+      "lowestPrice": 294400,
+      "latestCreatedAt": "2026-12-26T22:54:16.584Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "qatar-2022-best-of-rest",
+      "lowestEdition": 1,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "qatar-2022-best-of-rest",
+        "title": "Qatar 2022™: Best of the Rest",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//6f573eca-d805-4883-b272-fe632b4714cf.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//a3ace9fe-d578-4a79-9279-7562099f82b8.jpeg"
+      }
+    },
+    {
+      "uniqueCode": "plt-mc-1",
+      "type": "highlight",
+      "title": "FIFA Collect Platinum Membership Card",
+      "subtitle": "",
+      "image": "https://cdn-prod-storage-collect.fifa.com//083369a1-09c3-4d41-b884-6b6174489128.png",
+      "lowestPrice": 17500,
+      "latestCreatedAt": "2026-12-26T22:53:48.551Z",
+      "rarity": {
+        "code": "30",
+        "color": "#8055FE",
+        "name": "Epic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "plt-mc",
+      "lowestEdition": 2,
+      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//3dcf3ba7-2849-44a5-ab94-18dd33d06a2e.png",
+      "pack": {
+        "slug": "plt-mc",
+        "title": "FIFA Collect Platinum Membership Card",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//d32033ef-9b59-40ea-b9b3-e79b4c3c751d.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//083369a1-09c3-4d41-b884-6b6174489128.png"
+      }
+    },
+    {
       "uniqueCode": "ultra-ar",
       "type": "highlight",
       "title": "Argentina",
@@ -23,54 +71,6 @@
         "title": "Ultra Argentina — FWC2026 Dynamic Collectible",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//8c8f225b-da71-4f19-8066-127504435bc7.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//0d91a065-735e-412e-90ad-cd81cf0a2d73.png"
-      }
-    },
-    {
-      "uniqueCode": "plt-mc-1",
-      "type": "highlight",
-      "title": "FIFA Collect Platinum Membership Card",
-      "subtitle": "",
-      "image": "https://cdn-prod-storage-collect.fifa.com//083369a1-09c3-4d41-b884-6b6174489128.png",
-      "lowestPrice": 15500,
-      "latestCreatedAt": "2026-12-26T10:39:51.044Z",
-      "rarity": {
-        "code": "30",
-        "color": "#8055FE",
-        "name": "Epic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "plt-mc",
-      "lowestEdition": 2,
-      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//3dcf3ba7-2849-44a5-ab94-18dd33d06a2e.png",
-      "pack": {
-        "slug": "plt-mc",
-        "title": "FIFA Collect Platinum Membership Card",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//d32033ef-9b59-40ea-b9b3-e79b4c3c751d.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//083369a1-09c3-4d41-b884-6b6174489128.png"
-      }
-    },
-    {
-      "uniqueCode": "S2D02-01",
-      "type": "highlight",
-      "title": "Argentina",
-      "subtitle": "2022 FIFA World Cup Qatar™  \nARG 3 - 3 FRA, **SAVE: Emiliano Martinez 123'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//a3ace9fe-d578-4a79-9279-7562099f82b8.jpeg",
-      "lowestPrice": 194400,
-      "latestCreatedAt": "2026-12-26T10:06:14.302Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "qatar-2022-best-of-rest",
-      "lowestEdition": 1,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "qatar-2022-best-of-rest",
-        "title": "Qatar 2022™: Best of the Rest",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//6f573eca-d805-4883-b272-fe632b4714cf.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//a3ace9fe-d578-4a79-9279-7562099f82b8.jpeg"
       }
     },
     {
@@ -208,7 +208,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "regenesis-drop-2",
-      "lowestEdition": 1,
+      "lowestEdition": 11,
       "thumbnailImage": null,
       "pack": {
         "slug": "regenesis-drop-2",
@@ -472,7 +472,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "premium-nt-ch-rwd",
-      "lowestEdition": 7,
+      "lowestEdition": 12,
       "thumbnailImage": null,
       "pack": {
         "slug": "premium-nt-ch-rwd",
@@ -4288,7 +4288,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "defense-miracles-ch-rwd",
-      "lowestEdition": 1,
+      "lowestEdition": 2,
       "thumbnailImage": null,
       "pack": {
         "slug": "defense-miracles-ch-rwd",
@@ -9636,7 +9636,7 @@
       "title": "Brazil",
       "subtitle": "2002 FIFA World Cup Korea/Japan™<br/> ENG 1 - 2 BRA, **Goal: Ronaldinho 50'**",
       "image": "https://cdn-prod-storage-collect.fifa.com//613c9f89-575e-4a01-b199-79b986120d4c.jpeg",
-      "lowestPrice": 69900,
+      "lowestPrice": 80000,
       "latestCreatedAt": "2026-10-25T19:53:40.653Z",
       "rarity": {
         "code": "40",
@@ -22979,7 +22979,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "headers-sp-rwd",
-      "lowestEdition": 5,
+      "lowestEdition": 7,
       "thumbnailImage": null,
       "pack": {
         "slug": "headers-sp-rwd",
@@ -23795,7 +23795,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "fwc-gk-rwd-iconic",
-      "lowestEdition": 1,
+      "lowestEdition": 2,
       "thumbnailImage": null,
       "pack": {
         "slug": "fwc-gk-rwd-iconic",
@@ -27867,30 +27867,6 @@
       }
     },
     {
-      "uniqueCode": "pm-rw-01",
-      "type": "highlight",
-      "title": "Johan Cruijff - Best Midfielder",
-      "subtitle": "",
-      "image": "https://cdn-prod-storage-collect.fifa.com//42a57f87-cefa-4f94-9098-f88971f43f89.png",
-      "lowestPrice": 5299,
-      "latestCreatedAt": "2026-09-17T03:09:07.251Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "panini-1974-reward",
-      "lowestEdition": 1,
-      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//7dfc032e-9019-4120-911b-d855071be130.png",
-      "pack": {
-        "slug": "panini-1974-reward",
-        "title": "Surprise - Panini München 1974 Reward Pack",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//31ae5161-6967-4e19-ac14-82d03fb97946.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//42a57f87-cefa-4f94-9098-f88971f43f89.png"
-      }
-    },
-    {
       "uniqueCode": "R_CCC11",
       "type": "highlight",
       "title": "VIP Double Pass - Como Cup 2026",
@@ -28289,7 +28265,7 @@
       },
       "languageCode": "en-UK",
       "packSlug": "mexican-legends-drop",
-      "lowestEdition": 2,
+      "lowestEdition": 4,
       "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//c6fbbd77-dca7-4552-9591-ad9db177b8b7.png",
       "pack": {
         "slug": "mexican-legends-drop",
@@ -30517,7 +30493,7 @@
       "title": "Colombia",
       "subtitle": "2014 FIFA World Cup Brazil™  \nCOL 2 - 0 URU, **Goal: James Rodriguez 28'**",
       "image": "https://cdn-prod-storage-collect.fifa.com//0b2a85fa-3edf-4417-9c70-58d8e2b76f2e.jpeg",
-      "lowestPrice": 129900,
+      "lowestPrice": 300000,
       "latestCreatedAt": "2026-09-05T15:39:53.535Z",
       "rarity": {
         "code": "40",
@@ -31448,30 +31424,6 @@
       }
     },
     {
-      "uniqueCode": "eg-rw-01",
-      "type": "highlight",
-      "title": "Turkey",
-      "subtitle": "2002 FIFA World Cup Korea/Japan™ KOR 0-1  TUR **GOAL: Sukur 1'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//f5dd0ffa-8bec-4d8d-a146-30b8e05b4a10.jpeg",
-      "lowestPrice": 9900,
-      "latestCreatedAt": "2026-08-26T19:38:56.051Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "early-goals",
-      "lowestEdition": 4,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "early-goals",
-        "title": "Early Goals Magic",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//d217289d-de8a-40a3-afe8-b77c2bee7eed.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//f5dd0ffa-8bec-4d8d-a146-30b8e05b4a10.jpeg"
-      }
-    },
-    {
       "uniqueCode": "pott-06",
       "type": "highlight",
       "title": "Italy",
@@ -32024,30 +31976,6 @@
       }
     },
     {
-      "uniqueCode": "D02-01",
-      "type": "highlight",
-      "title": "France",
-      "subtitle": "2018 FIFA World Cup Russia™  \nFRA 4 - 3 ARG, **Goal: Kylian Mbappe 64'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//989782c3-0309-497b-8a03-b317d6f17696.jpeg",
-      "lowestPrice": 79900,
-      "latestCreatedAt": "2026-08-25T20:33:18.819Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "archive-drop",
-      "lowestEdition": 46,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "archive-drop",
-        "title": "FIFA Archives Drop",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//b148af63-ab4f-427d-8b98-a8b340222ccc.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//989782c3-0309-497b-8a03-b317d6f17696.jpeg"
-      }
-    },
-    {
       "uniqueCode": "RB_MH02",
       "type": "highlight",
       "title": "Botafogo x São Paulo",
@@ -32096,30 +32024,6 @@
       }
     },
     {
-      "uniqueCode": "ps-rw-01",
-      "type": "highlight",
-      "title": "Dino Zoff - SPAIN 1982",
-      "subtitle": "",
-      "image": "https://cdn-prod-storage-collect.fifa.com//bc84b68c-9876-4066-98b6-c672b0497bc3.png",
-      "lowestPrice": 7900,
-      "latestCreatedAt": "2026-08-25T20:00:58.466Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "panini-1982-reward",
-      "lowestEdition": 1,
-      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//494da03c-2220-4636-ac5e-cee6edc92bd7.png",
-      "pack": {
-        "slug": "panini-1982-reward",
-        "title": "Surprise - Panini España 1982 Reward Pack",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//b7450cc9-db14-4ffb-b6b5-f304fadc134d.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//bc84b68c-9876-4066-98b6-c672b0497bc3.png"
-      }
-    },
-    {
       "uniqueCode": "sp-bc-28",
       "type": "highlight",
       "title": "GERMANY",
@@ -32165,78 +32069,6 @@
         "title": "Genesis Drop",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//4db1f228-0dfe-4501-8863-e9bc45f95184.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//45f86e16-5b59-4d34-bbd4-1f29f5b34d5f.png"
-      }
-    },
-    {
-      "uniqueCode": "D05-03",
-      "type": "highlight",
-      "title": "Norway",
-      "subtitle": "FIFA Women's World Cup Sweden 1995™  \n GER 0 - 2 NOR, **Goal: Hege Riise 37'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//898fdf75-a3da-4857-baf8-499409f93481.jpeg",
-      "lowestPrice": 249900,
-      "latestCreatedAt": "2026-08-25T18:53:50.224Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "80s-90s-drop",
-      "lowestEdition": 92,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "80s-90s-drop",
-        "title": "Curator Collection - 80's and 90's",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//898fdf75-a3da-4857-baf8-499409f93481.jpeg"
-      }
-    },
-    {
-      "uniqueCode": "D05-02",
-      "type": "highlight",
-      "title": "Italy",
-      "subtitle": "1982 FIFA World Cup Spain™  \n ITA 3 - 1 FRG, **Goal: Marco Tardelli 69'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//20d97c14-9473-4467-bafb-b6af2578f719.jpeg",
-      "lowestPrice": 149900,
-      "latestCreatedAt": "2026-08-25T18:53:05.774Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "80s-90s-drop",
-      "lowestEdition": 38,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "80s-90s-drop",
-        "title": "Curator Collection - 80's and 90's",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//20d97c14-9473-4467-bafb-b6af2578f719.jpeg"
-      }
-    },
-    {
-      "uniqueCode": "D05-01",
-      "type": "highlight",
-      "title": "England",
-      "subtitle": "1990 FIFA World Cup Italy™  \n ENG 3 - 2 CMR, **Goal: Gary Lineker 106'**",
-      "image": "https://cdn-prod-storage-collect.fifa.com//df9c5752-7399-4f4a-b5b2-c4670a7c57b8.jpeg",
-      "lowestPrice": 70000,
-      "latestCreatedAt": "2026-08-25T18:46:11.399Z",
-      "rarity": {
-        "code": "40",
-        "color": "#DDBE5E",
-        "name": "Iconic"
-      },
-      "languageCode": "en-UK",
-      "packSlug": "80s-90s-drop",
-      "lowestEdition": 50,
-      "thumbnailImage": null,
-      "pack": {
-        "slug": "80s-90s-drop",
-        "title": "Curator Collection - 80's and 90's",
-        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
-        "image": "https://cdn-prod-storage-collect.fifa.com//df9c5752-7399-4f4a-b5b2-c4670a7c57b8.jpeg"
       }
     },
     {
@@ -32381,6 +32213,30 @@
         "title": "CF Monterrey - Estadio Monterrey",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//17348fdf-eab3-4649-ac90-028fefb5c234.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//10f1dfb7-5d7e-4603-afa3-65e62de7c27c.png"
+      }
+    },
+    {
+      "uniqueCode": "pm-rw-01",
+      "type": "highlight",
+      "title": "Johan Cruijff - Best Midfielder",
+      "subtitle": "",
+      "image": "https://cdn-prod-storage-collect.fifa.com//42a57f87-cefa-4f94-9098-f88971f43f89.png",
+      "lowestPrice": 5299,
+      "latestCreatedAt": "2026-08-24T05:29:10.352Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "panini-1974-reward",
+      "lowestEdition": 4,
+      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//7dfc032e-9019-4120-911b-d855071be130.png",
+      "pack": {
+        "slug": "panini-1974-reward",
+        "title": "Surprise - Panini München 1974 Reward Pack",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//31ae5161-6967-4e19-ac14-82d03fb97946.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//42a57f87-cefa-4f94-9098-f88971f43f89.png"
       }
     },
     {
@@ -35716,6 +35572,30 @@
       }
     },
     {
+      "uniqueCode": "eg-rw-01",
+      "type": "highlight",
+      "title": "Turkey",
+      "subtitle": "2002 FIFA World Cup Korea/Japan™ KOR 0-1  TUR **GOAL: Sukur 1'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//f5dd0ffa-8bec-4d8d-a146-30b8e05b4a10.jpeg",
+      "lowestPrice": 9900,
+      "latestCreatedAt": "2026-08-15T21:52:52.772Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "early-goals",
+      "lowestEdition": 4,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "early-goals",
+        "title": "Early Goals Magic",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//d217289d-de8a-40a3-afe8-b77c2bee7eed.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//f5dd0ffa-8bec-4d8d-a146-30b8e05b4a10.jpeg"
+      }
+    },
+    {
       "uniqueCode": "sp-bc-27",
       "type": "highlight",
       "title": "SPAIN",
@@ -36340,6 +36220,30 @@
       }
     },
     {
+      "uniqueCode": "ps-rw-01",
+      "type": "highlight",
+      "title": "Dino Zoff - SPAIN 1982",
+      "subtitle": "",
+      "image": "https://cdn-prod-storage-collect.fifa.com//bc84b68c-9876-4066-98b6-c672b0497bc3.png",
+      "lowestPrice": 7900,
+      "latestCreatedAt": "2026-08-14T01:16:05.240Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "panini-1982-reward",
+      "lowestEdition": 1,
+      "thumbnailImage": "https://cdn-prod-storage-collect.fifa.com//494da03c-2220-4636-ac5e-cee6edc92bd7.png",
+      "pack": {
+        "slug": "panini-1982-reward",
+        "title": "Surprise - Panini España 1982 Reward Pack",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//b7450cc9-db14-4ffb-b6b5-f304fadc134d.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//bc84b68c-9876-4066-98b6-c672b0497bc3.png"
+      }
+    },
+    {
       "uniqueCode": "sp-s4-52",
       "type": "highlight",
       "title": "NO LONGER VALID - Collectible valid as RTB for 2 tickets to a FIFA Club World Cup 2025™ M48 RB Salzburg vs Real Madrid",
@@ -36505,6 +36409,30 @@
         "title": "Curator Collection - South American Flair",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//4fc37706-9cd8-4e9e-9957-3c16598e2758.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//722b6429-0a6e-4955-97c2-4089017f0392.jpeg"
+      }
+    },
+    {
+      "uniqueCode": "D02-01",
+      "type": "highlight",
+      "title": "France",
+      "subtitle": "2018 FIFA World Cup Russia™  \nFRA 4 - 3 ARG, **Goal: Kylian Mbappe 64'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//989782c3-0309-497b-8a03-b317d6f17696.jpeg",
+      "lowestPrice": 89900,
+      "latestCreatedAt": "2026-08-13T02:30:17.031Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "archive-drop",
+      "lowestEdition": 46,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "archive-drop",
+        "title": "FIFA Archives Drop",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//b148af63-ab4f-427d-8b98-a8b340222ccc.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//989782c3-0309-497b-8a03-b317d6f17696.jpeg"
       }
     },
     {
@@ -39415,6 +39343,30 @@
         "title": "M89 EXCLUSIVE Dynamic Match Pack",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//ce33677e-3220-447b-af56-c94dc4fb2b5a.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//7d835746-bfc9-4f63-970a-70314d66a454.png"
+      }
+    },
+    {
+      "uniqueCode": "D05-02",
+      "type": "highlight",
+      "title": "Italy",
+      "subtitle": "1982 FIFA World Cup Spain™  \n ITA 3 - 1 FRG, **Goal: Marco Tardelli 69'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//20d97c14-9473-4467-bafb-b6af2578f719.jpeg",
+      "lowestPrice": 250000,
+      "latestCreatedAt": "2026-07-19T18:51:03.338Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "80s-90s-drop",
+      "lowestEdition": 38,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "80s-90s-drop",
+        "title": "Curator Collection - 80's and 90's",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//20d97c14-9473-4467-bafb-b6af2578f719.jpeg"
       }
     },
     {
@@ -48058,6 +48010,30 @@
       }
     },
     {
+      "uniqueCode": "D05-01",
+      "type": "highlight",
+      "title": "England",
+      "subtitle": "1990 FIFA World Cup Italy™  \n ENG 3 - 2 CMR, **Goal: Gary Lineker 106'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//df9c5752-7399-4f4a-b5b2-c4670a7c57b8.jpeg",
+      "lowestPrice": 70000,
+      "latestCreatedAt": "2025-12-08T14:31:47.456Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "80s-90s-drop",
+      "lowestEdition": 175,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "80s-90s-drop",
+        "title": "Curator Collection - 80's and 90's",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//df9c5752-7399-4f4a-b5b2-c4670a7c57b8.jpeg"
+      }
+    },
+    {
       "uniqueCode": "ET_M02",
       "type": "highlight",
       "title": "Extra Time Collectible",
@@ -53982,6 +53958,30 @@
         "title": "Memorable Penalties - Reward Pack",
         "coverImage": "https://cdn-prod-storage-collect.fifa.com//c48e2f22-33a4-4d79-af28-6e2a5bab79ee.png",
         "image": "https://cdn-prod-storage-collect.fifa.com//817d2d2a-420b-4d17-a3e2-d6ff0def1ff5.png"
+      }
+    },
+    {
+      "uniqueCode": "D05-03",
+      "type": "highlight",
+      "title": "Norway",
+      "subtitle": "FIFA Women's World Cup Sweden 1995™  \n GER 0 - 2 NOR, **Goal: Hege Riise 37'**",
+      "image": "https://cdn-prod-storage-collect.fifa.com//898fdf75-a3da-4857-baf8-499409f93481.jpeg",
+      "lowestPrice": 2000000,
+      "latestCreatedAt": "2025-03-14T19:40:05.748Z",
+      "rarity": {
+        "code": "40",
+        "color": "#DDBE5E",
+        "name": "Iconic"
+      },
+      "languageCode": "en-UK",
+      "packSlug": "80s-90s-drop",
+      "lowestEdition": 257,
+      "thumbnailImage": null,
+      "pack": {
+        "slug": "80s-90s-drop",
+        "title": "Curator Collection - 80's and 90's",
+        "coverImage": "https://cdn-prod-storage-collect.fifa.com//29e9cdd9-39c3-41e6-b25d-46717d5d2561.png",
+        "image": "https://cdn-prod-storage-collect.fifa.com//898fdf75-a3da-4857-baf8-499409f93481.jpeg"
       }
     },
     {
